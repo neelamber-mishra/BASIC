@@ -1,0 +1,6 @@
+11 LET A = 1
+19 PRINT A
+31 LET A = A + 1
+39 IF A < 5 THEN GOTO 19
+51 END
+
